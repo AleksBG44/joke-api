@@ -1,0 +1,12 @@
+body {
+    color: white;
+    background-color: rgb(125, 127, 179);
+}
+
+#get{
+    padding: 10px 20px;
+}
+
+h2, h3{
+    color: rgb(56, 5, 143);
+}
